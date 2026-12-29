@@ -1,4 +1,4 @@
-# 🛡️ AI-Phishing Detection Tool
+# 🛡️ AI Phishing Detection Tool
 
 An AI-powered phishing detection system that combines a **machine learning backend** with a **Chrome browser extension** to flag suspicious or malicious URLs in real time, plus an early-stage **React dashboard** for manual URL checks.
 
